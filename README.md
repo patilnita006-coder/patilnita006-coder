@@ -1,5 +1,49 @@
-# 💫 About Me:
-🔭 I'm currently working on Python Full Stack Development and building practical software solutions.<br><br>👯 I'm looking to collaborate on Python, AI, Machine Learning and Web Development projects.<br><br>🤝 I'm looking for help with Advanced Python, AI, Generative AI and building real-world applications.<br><br>🌱 I'm currently learning Artificial Intelligence, LangChain, LLMs, FastAPI and AI tools.<br><br>💬 Ask me about Python, Flask, FastAPI, SQL, REST APIs, Git, Docker and Web Development.<br><br>⚡ Fun fact: I love learning new technologies and turning ideas into practical projects.
+# 👋 Hi, I'm a Python Developer
+
+### 💻 Python Full Stack Developer | AI & Generative AI Enthusiast
+
+---
+
+## 🚀 About Me
+
+- 🔭 I'm currently working on Python Full Stack Development.
+- 🌱 I'm learning Artificial Intelligence, Generative AI, LangChain, LLMs and RAG.
+- 💡 I'm interested in building real-world applications and AI-powered solutions.
+- 🤝 I'm looking to collaborate on Python, AI, Machine Learning and Web Development projects.
+- 💬 Ask me about Python, Flask, FastAPI, SQL, REST APIs and Git.
+- ⚡ I love learning new technologies and developing practical projects.
+
+---
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Backend:** Flask, FastAPI, REST APIs
+- **Database:** MySQL, ChromaDB
+- **AI & GenAI:** LLMs, RAG, LangChain, Embeddings
+- **Tools:** Git, GitHub, VS Code, Docker
+
+---
+
+## 📚 Currently Learning
+
+- Artificial Intelligence
+- Generative AI
+- LangChain
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [@patilnita006-coder](https://github.com/patilnita006-coder)
+
+---
+
+⭐ *Always learning, always building, always growing!*
+
 
 
 ## 🌐 Socials:
